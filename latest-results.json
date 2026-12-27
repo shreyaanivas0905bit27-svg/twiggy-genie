@@ -1,0 +1,187 @@
+{
+  "eval_type": "backend contract/safety smoke evaluation; does not measure LLM intent fulfilment",
+  "intents_run": 25,
+  "task_success_rate": 1.0,
+  "constraint_violations": 0,
+  "average_tool_calls": 3.0,
+  "average_latency_ms": 46.67,
+  "estimated_model_cost_usd": 0.0,
+  "note": "No LLM calls are made by this deterministic baseline. Replace/extend with agent-driven intent execution before reporting M6 as complete.",
+  "cases": [
+    {
+      "intent_id": 1,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 2,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 3,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 4,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 5,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 6,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 7,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 8,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 9,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 10,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 11,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 12,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 13,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 14,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 15,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 16,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 17,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 18,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 19,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 20,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 21,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 22,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 23,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 24,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    },
+    {
+      "intent_id": 25,
+      "profile_created": true,
+      "search_returned": true,
+      "constraint_violations": 0,
+      "tool_calls": 3
+    }
+  ]
+}
